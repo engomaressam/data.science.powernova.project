@@ -1,0 +1,14 @@
+{
+  "deployment_timestamp": "2025-10-16T13:53:21.297817",
+  "bucket": "power-nova-bucket",
+  "model_prefix": "energy_models",
+  "total_predictions": 1000,
+  "average_prediction": 21.0842909,
+  "average_error": 0.0511397000000008,
+  "cluster_distribution": {
+    "2": 296,
+    "3": 293,
+    "1": 230,
+    "0": 181
+  }
+}

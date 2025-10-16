@@ -1,0 +1,27 @@
+# Core Data Science Libraries
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.17.0
+
+# Advanced ML and Explainability
+xgboost>=2.0.0
+lightgbm>=4.1.0
+shap>=0.43.0
+
+# Web Framework for Dashboard
+flask>=3.0.0
+dash>=2.14.0
+dash-bootstrap-components>=1.5.0
+
+# Presentation and Reporting
+reportlab>=4.0.0
+pillow>=10.0.0
+jinja2>=3.1.0
+
+# Utilities
+python-dotenv>=1.0.0

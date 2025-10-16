@@ -1,0 +1,31 @@
+{
+  "performance": {
+    "cv_r2": 0.9931675761893203,
+    "test_r2": 0.9936390891250476,
+    "rmse": 0.6250082908010121,
+    "mae": 0.0511397000000008
+  },
+  "cluster_sizes": {
+    "0": 181,
+    "1": 230,
+    "2": 296,
+    "3": 293
+  },
+  "cluster_mean_consumption": {
+    "0": 17.19635359116022,
+    "1": 31.324304347826086,
+    "2": 20.631216216216217,
+    "3": 15.989215017064847
+  },
+  "solar_impact": {
+    "with_solar": 17.961238390092877,
+    "without_solar": 22.6105317577548,
+    "savings_kwh": 4.649293367661922,
+    "savings_pct": 20.562512272924945
+  },
+  "recommendations": [
+    "Cluster 1 (230 customers): High consumption pattern (31.3 kWh avg). Recommend energy audit programs, smart thermostat installation, and time-of-use rate plans.",
+    "Solar Adoption: 389 high-consumption customers without solar. Promote solar installation programs with estimated 20.6% savings.",
+    "Demand Response: Implement peak-load management programs for high-consumption periods. Target customers in high-usage clusters for participation incentives."
+  ]
+}

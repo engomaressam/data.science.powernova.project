@@ -1,0 +1,15 @@
+
+DEPLOYMENT SUMMARY
+==================
+Timestamp: 2025-10-16T13:53:21.297817
+S3 Bucket: power-nova-bucket
+Model Prefix: energy_models
+Total Predictions: 1000
+Average Predicted Consumption: 21.08 kWh
+Average Prediction Error: 0.05 kWh
+
+Cluster Distribution:
+  Cluster 0: 181 samples (18.1%)
+  Cluster 1: 230 samples (23.0%)
+  Cluster 2: 296 samples (29.6%)
+  Cluster 3: 293 samples (29.3%)

@@ -1,0 +1,27 @@
+{
+  "timestamp": "2025-10-16T14:07:32.156984",
+  "solar_program": {
+    "target_customers": 1975,
+    "annual_savings_kwh": 4098445.2415,
+    "annual_savings_usd": 614766.7862249999,
+    "program_cost_usd": 8887500.0,
+    "roi_years": 14.456701629204872,
+    "five_year_net_value": -5813666.068875
+  },
+  "efficiency_program": {
+    "target_customers": 1170,
+    "annual_savings_kwh": 2672818.35,
+    "annual_savings_usd": 400922.7525,
+    "program_investment_usd": 528000.0,
+    "roi_years": 1.3169619252277283,
+    "five_year_net_value": 1476613.7625
+  },
+  "combined_impact": {
+    "total_customers": 3145,
+    "total_annual_savings": 1015689.5387249999,
+    "total_investment": 9415500.0,
+    "five_year_net_value": -4337052.306375001,
+    "roi_percentage": -46.06289954197866,
+    "annual_co2_reduction_tons": 2826.4802650544466
+  }
+}
