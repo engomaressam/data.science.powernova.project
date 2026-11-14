@@ -168,7 +168,7 @@ roi_report = {
 
 with open('roi_analysis_report.json', 'w') as f:
     json.dump(roi_report, f, indent=2)
-print("\n   ✓ Saved: roi_analysis_report.json")
+print("\n   Saved: roi_analysis_report.json")
 
 # Visualization
 fig, axes = plt.subplots(2, 2, figsize=(15, 12))
@@ -234,7 +234,7 @@ ax4.grid(True, alpha=0.3, axis='y')
 
 plt.tight_layout()
 plt.savefig('roi_business_impact_analysis.png', dpi=150, bbox_inches='tight')
-print("   ✓ Saved: roi_business_impact_analysis.png")
+print("   Saved: roi_business_impact_analysis.png")
 plt.close()
 
 print("\n" + "=" * 80)

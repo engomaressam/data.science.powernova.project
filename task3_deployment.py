@@ -51,10 +51,10 @@ def deploy_energy_models(models, config):
             with open(model_path, 'wb') as f:
                 pickle.dump(model, f)
             
-            print(f"   ✓ Uploaded: {name}.pkl to s3://{config['bucket']}/{s3_key}")
+            print(f"   Uploaded: {name}.pkl to s3://{config['bucket']}/{s3_key}")
             
         except Exception as e:
-            print(f"   ✗ Failed to upload '{name}': {e}")
+            print(f"   Failed to upload '{name}': {e}")
             continue
     
     print(f"\n3. LOADING MODELS FROM S3:")
@@ -68,10 +68,10 @@ def deploy_energy_models(models, config):
                 loaded_model = pickle.load(f)
             
             loaded_models[name] = loaded_model
-            print(f"   ✓ Loaded: {name} from s3://{config['bucket']}/{s3_key}")
+            print(f"   Loaded: {name} from s3://{config['bucket']}/{s3_key}")
             
         except Exception as e:
-            print(f"   ✗ Failed to load '{name}': {e}")
+            print(f"   Failed to load '{name}': {e}")
     
     return loaded_models
 
@@ -100,8 +100,8 @@ def batch_inference(deployed_models, test_data, clustering_features, selector):
     consumption_preds = deployed_models['consumption_model'].predict(X_test_sel)
     cluster_labels = deployed_models['cluster_model'].predict(X_scaled_test)
     
-    print(f"   ✓ Energy consumption predictions: {len(consumption_preds)}")
-    print(f"   ✓ Cluster assignments: {len(cluster_labels)}")
+    print(f"   Energy consumption predictions: {len(consumption_preds)}")
+    print(f"   Cluster assignments: {len(cluster_labels)}")
     
     # Create predictions dataframe
     predictions_df = test_data.copy()
@@ -120,7 +120,7 @@ def save_deployment_artifacts(predictions_df, config):
     # Save predictions
     predictions_file = 'production_predictions.csv'
     predictions_df.to_csv(predictions_file, index=False)
-    print(f"   ✓ Predictions saved: {predictions_file}")
+    print(f"   Predictions saved: {predictions_file}")
     
     # Create deployment metadata
     metadata = {
@@ -136,7 +136,7 @@ def save_deployment_artifacts(predictions_df, config):
     metadata_file = 'deployment_metadata.json'
     with open(metadata_file, 'w') as f:
         json.dump(metadata, f, indent=2)
-    print(f"   ✓ Metadata saved: {metadata_file}")
+    print(f"   Metadata saved: {metadata_file}")
     
     # Save deployment summary
     summary = f"""
@@ -158,7 +158,7 @@ Cluster Distribution:
     summary_file = 'deployment_summary.txt'
     with open(summary_file, 'w') as f:
         f.write(summary)
-    print(f"   ✓ Summary saved: {summary_file}")
+    print(f"   Summary saved: {summary_file}")
     
     return metadata
 

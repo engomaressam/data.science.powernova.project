@@ -198,7 +198,7 @@ def create_visualizations(predictions_df):
     
     plt.tight_layout()
     plt.savefig('cluster_analysis.png', dpi=100, bbox_inches='tight')
-    print("   ✓ Saved: cluster_analysis.png")
+    print("   Saved: cluster_analysis.png")
     
     # Figure 2: Prediction Performance
     fig, axes = plt.subplots(1, 2, figsize=(15, 6))
@@ -226,7 +226,7 @@ def create_visualizations(predictions_df):
     
     plt.tight_layout()
     plt.savefig('prediction_performance.png', dpi=100, bbox_inches='tight')
-    print("   ✓ Saved: prediction_performance.png")
+    print("   Saved: prediction_performance.png")
     
     plt.close('all')
 
@@ -300,12 +300,12 @@ Report Generated: """ + pd.Timestamp.now().strftime('%Y-%m-%d %H:%M:%S') + """
     
     with open('insights_report.txt', 'w') as f:
         f.write(report)
-    print("   ✓ Saved: insights_report.txt")
+    print("   Saved: insights_report.txt")
     
     # Save insights as JSON
     with open('insights.json', 'w') as f:
         json.dump(insights, f, indent=2)
-    print("   ✓ Saved: insights.json")
+    print("   Saved: insights.json")
 
 # Execute Task 4
 if __name__ == "__main__":

@@ -474,38 +474,38 @@ story.append(Spacer(1, 0.2*inch))
 
 skills_text = """
 <b>Data Science & Analytics:</b><br/>
-✓ Exploratory data analysis with statistical rigor<br/>
-✓ Advanced feature engineering (19 domain-specific features)<br/>
-✓ Data visualization and storytelling<br/>
-✓ Hypothesis testing and validation<br/><br/>
+Exploratory data analysis with statistical rigor<br/>
+Advanced feature engineering (19 domain-specific features)<br/>
+Data visualization and storytelling<br/>
+Hypothesis testing and validation<br/><br/>
 
 <b>Machine Learning:</b><br/>
-✓ Supervised learning: Regression (8 algorithms compared)<br/>
-✓ Unsupervised learning: Clustering (K-Means, elbow method)<br/>
-✓ Ensemble methods: Random Forest, Gradient Boosting, XGBoost<br/>
-✓ Model selection with cross-validation<br/>
-✓ Hyperparameter optimization<br/>
-✓ Model explainability (SHAP values)<br/><br/>
+Supervised learning: Regression (8 algorithms compared)<br/>
+Unsupervised learning: Clustering (K-Means, elbow method)<br/>
+Ensemble methods: Random Forest, Gradient Boosting, XGBoost<br/>
+Model selection with cross-validation<br/>
+Hyperparameter optimization<br/>
+Model explainability (SHAP values)<br/><br/>
 
 <b>Cloud & Deployment:</b><br/>
-✓ AWS S3 model storage and versioning<br/>
-✓ SageMaker batch processing architecture<br/>
-✓ Production pipeline development<br/>
-✓ Monitoring and alerting strategies<br/>
-✓ Resource optimization (cost management)<br/><br/>
+AWS S3 model storage and versioning<br/>
+SageMaker batch processing architecture<br/>
+Production pipeline development<br/>
+Monitoring and alerting strategies<br/>
+Resource optimization (cost management)<br/><br/>
 
 <b>Software Engineering:</b><br/>
-✓ Clean, modular code architecture<br/>
-✓ Comprehensive documentation<br/>
-✓ Version control (Git/GitHub)<br/>
-✓ Error handling and logging<br/>
-✓ Reproducible research practices<br/><br/>
+Clean, modular code architecture<br/>
+Comprehensive documentation<br/>
+Version control (Git/GitHub)<br/>
+Error handling and logging<br/>
+Reproducible research practices<br/><br/>
 
 <b>Business Analysis:</b><br/>
-✓ ROI calculation and financial modeling<br/>
-✓ Stakeholder communication<br/>
-✓ Strategic recommendation formulation<br/>
-✓ Quantitative impact assessment
+ROI calculation and financial modeling<br/>
+Stakeholder communication<br/>
+Strategic recommendation formulation<br/>
+Quantitative impact assessment
 """
 story.append(Paragraph(skills_text, body_style))
 
@@ -521,11 +521,11 @@ story.append(Paragraph("Project Success Metrics", heading_style))
 
 success_data = [
     ['Metric', 'Target', 'Achieved', 'Status'],
-    ['Model Accuracy (R²)', '> 0.90', '0.9973', '✓ EXCEEDED'],
-    ['Prediction Error (MAE)', '< 1 kWh', '0.16 kWh', '✓ EXCEEDED'],
-    ['Customer Segments', '3-5', '4 distinct', '✓ ACHIEVED'],
-    ['Deployment Success', '> 95%', '100%', '✓ EXCEEDED'],
-    ['Business Impact', 'Quantified', '$400K+/year', '✓ EXCEEDED'],
+    ['Model Accuracy (R²)', '> 0.90', '0.9973', 'EXCEEDED'],
+    ['Prediction Error (MAE)', '< 1 kWh', '0.16 kWh', 'EXCEEDED'],
+    ['Customer Segments', '3-5', '4 distinct', 'ACHIEVED'],
+    ['Deployment Success', '> 95%', '100%', 'EXCEEDED'],
+    ['Business Impact', 'Quantified', '$400K+/year', 'EXCEEDED'],
 ]
 
 success_table = Table(success_data, colWidths=[2*inch, 1.2*inch, 1.2*inch, 1.2*inch])
@@ -583,7 +583,7 @@ story.append(closing_text)
 print("\nGenerating PDF presentation...")
 doc.build(story)
 
-print(f"\n✓ PDF presentation created: {pdf_filename}")
+print(f"\nPDF presentation created: {pdf_filename}")
 print(f"  Pages: 12")
 print(f"  Size: Professional Letter format")
 print(f"  Content: Complete project overview with visualizations")

@@ -53,16 +53,16 @@ models = {
 try:
     import xgboost as xgb
     models['XGBoost'] = xgb.XGBRegressor(n_estimators=100, random_state=42, verbosity=0)
-    print("   ✓ XGBoost available")
+    print("   XGBoost available")
 except ImportError:
-    print("   ⚠️  XGBoost not available")
+    print("    XGBoost not available")
 
 try:
     import lightgbm as lgb
     models['LightGBM'] = lgb.LGBMRegressor(n_estimators=100, random_state=42, verbose=-1)
-    print("   ✓ LightGBM available")
+    print("   LightGBM available")
 except ImportError:
-    print("   ⚠️  LightGBM not available")
+    print("    LightGBM not available")
 
 print(f"\n2. TRAINING AND EVALUATING {len(models)} MODELS:")
 print("=" * 80)
@@ -118,7 +118,7 @@ print(results_df.to_string(index=False))
 
 # Save results
 results_df.to_csv('model_comparison_results.csv', index=False)
-print("\n   ✓ Saved: model_comparison_results.csv")
+print("\n   Saved: model_comparison_results.csv")
 
 # Visualizations
 fig, axes = plt.subplots(2, 2, figsize=(15, 12))
@@ -175,7 +175,7 @@ ax4.grid(True, alpha=0.3)
 
 plt.tight_layout()
 plt.savefig('model_comparison_analysis.png', dpi=150, bbox_inches='tight')
-print("   ✓ Saved: model_comparison_analysis.png")
+print("   Saved: model_comparison_analysis.png")
 plt.close()
 
 # Best model summary

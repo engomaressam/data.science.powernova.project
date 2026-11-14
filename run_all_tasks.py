@@ -20,10 +20,10 @@ def run_task(script_name, task_name):
             check=True
         )
         print(result.stdout)
-        print(f"✅ {task_name} - COMPLETE")
+        print(f"{task_name} - COMPLETE")
         return True
     except subprocess.CalledProcessError as e:
-        print(f"❌ {task_name} - FAILED")
+        print(f"{task_name} - FAILED")
         print(f"Error: {e.stderr}")
         return False
 
@@ -47,7 +47,7 @@ def main():
         results.append((name, success))
         
         if not success:
-            print(f"\n❌ Execution stopped at {name}")
+            print(f"\nExecution stopped at {name}")
             break
     
     # Summary
@@ -56,27 +56,27 @@ def main():
     print("=" * 80)
     
     for name, success in results:
-        status = "✅ COMPLETE" if success else "❌ FAILED"
+        status = "COMPLETE" if success else "FAILED"
         print(f"{status} - {name}")
     
     all_success = all(success for _, success in results)
     
     if all_success:
         print("\n" + "=" * 80)
-        print("🎉 ALL TASKS COMPLETED SUCCESSFULLY!")
+        print("ALL TASKS COMPLETED SUCCESSFULLY!")
         print("=" * 80)
         print(f"\nGenerated Files:")
-        print("  📊 Data: featurized_data.csv, production_predictions.csv")
-        print("  🤖 Models: consumption_model.pkl, cluster_model.pkl")
-        print("  📈 Visualizations: *.png files")
-        print("  📄 Reports: insights_report.txt, insights.json")
+        print("  Data: featurized_data.csv, production_predictions.csv")
+        print("  Models: consumption_model.pkl, cluster_model.pkl")
+        print("  Visualizations: *.png files")
+        print("  Reports: insights_report.txt, insights.json")
         print("\nNext Steps:")
         print("  1. Review CAPSTONE_SUMMARY.md for comprehensive overview")
         print("  2. Check insights_report.txt for business recommendations")
         print("  3. View PNG files for visualizations")
         print("  4. Explore production_predictions.csv for predictions")
     else:
-        print("\n⚠️  Some tasks failed. Please check error messages above.")
+        print("\n Some tasks failed. Please check error messages above.")
     
     return all_success
 

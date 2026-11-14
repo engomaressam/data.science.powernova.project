@@ -1,4 +1,4 @@
-# 🔋 PowerNova Energy Optimization - ML Capstone Project
+# PowerNova Energy Optimization - ML Capstone Project
 
 [![Python](https://img.shields.io/badge/Python-3.13-blue.svg)](https://www.python.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3+-orange.svg)](https://scikit-learn.org/)
@@ -11,11 +11,11 @@
 
 ---
 
-## 📊 Project Overview
+## Project Overview
 
 This capstone project delivers a production-ready ML solution for **PowerNova**, a next-generation energy analytics company. The system predicts residential energy consumption, segments customers into actionable groups, and generates data-driven recommendations for energy optimization programs.
 
-### 🎯 Key Results
+### Key Results
 
 - **Model Accuracy:** R² = 0.9973 (Gradient Boosting)
 - **Prediction Error:** MAE = 0.05 kWh
@@ -25,23 +25,23 @@ This capstone project delivers a production-ready ML solution for **PowerNova**,
 
 ---
 
-## 🚀 Features
+## Features
 
 ### Core ML Pipeline
-- ✅ **Advanced Feature Engineering** - 19 engineered features from 15 originals
-- ✅ **Multiple Model Comparison** - 8 algorithms benchmarked (RF, XGBoost, LightGBM, etc.)
-- ✅ **Customer Segmentation** - K-Means clustering with optimal k=4
-- ✅ **AWS Deployment Ready** - S3 batch processing architecture
+- **Advanced Feature Engineering** - 19 engineered features from 15 originals
+- **Multiple Model Comparison** - 8 algorithms benchmarked (RF, XGBoost, LightGBM, etc.)
+- **Customer Segmentation** - K-Means clustering with optimal k=4
+- **AWS Deployment Ready** - S3 batch processing architecture
 
 ### Advanced Features (Portfolio Enhancements)
-- 🔍 **SHAP Explainability** - Model interpretability for stakeholders
-- 💰 **ROI Calculator** - Business impact simulator with 5-year projections
-- 📊 **Interactive Visualizations** - Executive-ready dashboards
-- 📈 **Model Performance Tracking** - Comprehensive evaluation metrics
+- **SHAP Explainability** - Model interpretability for stakeholders
+- **ROI Calculator** - Business impact simulator with 5-year projections
+- **Interactive Visualizations** - Executive-ready dashboards
+- **Model Performance Tracking** - Comprehensive evaluation metrics
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 data.science.project/
@@ -86,7 +86,7 @@ data.science.project/
 
 ---
 
-## 🛠️ Installation & Setup
+## Installation & Setup
 
 ### Prerequisites
 - Python 3.13+
@@ -130,7 +130,7 @@ python advanced_roi_calculator.py
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 **Source:** PowerNova Smart Meter Pilot Program  
 **Records:** 5,000 daily observations  
@@ -145,7 +145,7 @@ python advanced_roi_calculator.py
 
 ---
 
-## 🤖 Models & Performance
+## Models & Performance
 
 ### Regression (Energy Prediction)
 
@@ -163,13 +163,13 @@ python advanced_roi_calculator.py
 | Cluster | Size | Avg Consumption | Characteristics |
 |---------|------|-----------------|-----------------|
 | 0 | 18% | 17.2 kWh | Low usage, 40% solar |
-| 1 | 23% | **31.3 kWh** | **High usage** ⚠️ |
+| 1 | 23% | **31.3 kWh** | **High usage** |
 | 2 | 30% | 20.6 kWh | Average, solar opportunity |
 | 3 | 29% | 16.0 kWh | Very low, best practices |
 
 ---
 
-## 💼 Business Impact
+## Business Impact
 
 ### Identified Opportunities
 
@@ -177,7 +177,7 @@ python advanced_roi_calculator.py
 - **Customers:** 1,170 high-usage households
 - **Intervention:** Smart thermostats + energy audits
 - **Annual Savings:** $400,923
-- **ROI Period:** 1.3 years ✅
+- **ROI Period:** 1.3 years
 - **5-Year Net Value:** $1.48M
 
 **2. Solar Adoption Campaign**
@@ -188,14 +188,14 @@ python advanced_roi_calculator.py
 - **Environmental Impact:** 2,826 tons CO2/year
 
 ### Key Recommendations
-1. ✅ **Priority 1:** Deploy efficiency programs to Cluster 1 (immediate ROI)
-2. 📊 **Priority 2:** Implement predictive monitoring for anomaly detection
-3. ☀️ **Priority 3:** Targeted solar campaigns with financing options
-4. ⚡ **Priority 4:** Peak-load demand response programs
+1. **Priority 1:** Deploy efficiency programs to Cluster 1 (immediate ROI)
+2. **Priority 2:** Implement predictive monitoring for anomaly detection
+3. **Priority 3:** Targeted solar campaigns with financing options
+4. **Priority 4:** Peak-load demand response programs
 
 ---
 
-## 🔬 Technical Highlights
+## Technical Highlights
 
 ### Feature Engineering Innovation
 - **Solar-Adjusted Usage:** Estimates pre-solar consumption for fair comparison
@@ -217,7 +217,7 @@ python advanced_roi_calculator.py
 
 ---
 
-## 📈 Results & Visualizations
+## Results & Visualizations
 
 ### Model Performance
 ![Prediction Performance](prediction_performance.png)
@@ -233,7 +233,7 @@ python advanced_roi_calculator.py
 
 ---
 
-## 🎓 Skills Demonstrated
+## Skills Demonstrated
 
 ### Data Science
 - Advanced feature engineering
@@ -262,7 +262,7 @@ python advanced_roi_calculator.py
 
 ---
 
-## 📝 Documentation
+## Documentation
 
 - **[Technical Summary](ACTUAL_DATASET_SUMMARY.md)** - Comprehensive technical documentation
 - **[Business Insights](insights_report.txt)** - Executive summary and recommendations
@@ -271,7 +271,7 @@ python advanced_roi_calculator.py
 
 ---
 
-## 🚀 Future Enhancements
+## Future Enhancements
 
 ### Short-term (3 months)
 - [ ] Real-time streaming predictions with AWS Kinesis
@@ -287,7 +287,7 @@ python advanced_roi_calculator.py
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Diaa Essam**  
 Data Scientist | ML Engineer
@@ -298,13 +298,13 @@ Data Scientist | ML Engineer
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - **PowerNova** - For providing the energy consumption dataset
 - **Course Instructors** - For guidance throughout the capstone project
@@ -312,14 +312,14 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 📞 Contact
+## Contact
 
 For questions, collaboration opportunities, or project inquiries:
 
-- 📧 Email: your.email@example.com
-- 💼 LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
-- 🌐 Portfolio: [yourportfolio.com](https://yourportfolio.com)
+- Email: your.email@example.com
+- LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
+- Portfolio: [yourportfolio.com](https://yourportfolio.com)
 
 ---
 
-**⭐ If you find this project useful, please consider giving it a star!**
+**If you find this project useful, please consider giving it a star!**

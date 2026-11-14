@@ -55,7 +55,7 @@ try:
     plt.title('Feature Importance (SHAP Values)', fontsize=14, fontweight='bold')
     plt.tight_layout()
     plt.savefig('shap_feature_importance.png', dpi=150, bbox_inches='tight')
-    print("   ✓ Saved: shap_feature_importance.png")
+    print("   Saved: shap_feature_importance.png")
     plt.close()
     
     # Detailed summary plot
@@ -64,7 +64,7 @@ try:
     plt.title('SHAP Summary Plot - Feature Impact', fontsize=14, fontweight='bold')
     plt.tight_layout()
     plt.savefig('shap_summary_detailed.png', dpi=150, bbox_inches='tight')
-    print("   ✓ Saved: shap_summary_detailed.png")
+    print("   Saved: shap_summary_detailed.png")
     plt.close()
     
     # Single prediction explanation
@@ -78,13 +78,13 @@ try:
     plt.title('Single Prediction Explanation (Sample)', fontsize=14, fontweight='bold')
     plt.tight_layout()
     plt.savefig('shap_waterfall_example.png', dpi=150, bbox_inches='tight')
-    print("   ✓ Saved: shap_waterfall_example.png")
+    print("   Saved: shap_waterfall_example.png")
     plt.close()
     
     print("\n   SHAP analysis complete!")
     
 except ImportError:
-    print("\n   ⚠️  SHAP not installed. Using alternative explainability methods.")
+    print("\n    SHAP not installed. Using alternative explainability methods.")
     
     # Fallback: Feature importance from Random Forest
     print("\n2. FEATURE IMPORTANCE ANALYSIS:")
@@ -106,7 +106,7 @@ except ImportError:
     plt.gca().invert_yaxis()
     plt.tight_layout()
     plt.savefig('feature_importance_analysis.png', dpi=150, bbox_inches='tight')
-    print("\n   ✓ Saved: feature_importance_analysis.png")
+    print("\n   Saved: feature_importance_analysis.png")
     plt.close()
 
 print("\n" + "=" * 80)
