@@ -73,7 +73,6 @@ data.science.project/
 │   └── roi_business_impact_analysis.png  # ROI Projections
 │
 ├── Reports
-│   ├── ACTUAL_DATASET_SUMMARY.md         # Technical Documentation
 │   ├── insights_report.txt               # Business Analysis
 │   ├── model_comparison_results.csv      # Performance Metrics
 │   └── roi_analysis_report.json          # Financial Projections
@@ -264,7 +263,6 @@ python advanced_roi_calculator.py
 
 ## Documentation
 
-- **[Technical Summary](ACTUAL_DATASET_SUMMARY.md)** - Comprehensive technical documentation
 - **[Business Insights](insights_report.txt)** - Executive summary and recommendations
 - **[Model Metrics](model_metrics.json)** - Detailed performance statistics
 - **[ROI Report](roi_analysis_report.json)** - Financial impact analysis
