@@ -289,7 +289,7 @@ Omar Essam El Sherbiny: [website](https://omaressam.web.app) · [LinkedIn](https
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+MIT. See `LICENSE`.
 
 ## Acknowledgments
 
