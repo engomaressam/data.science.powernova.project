@@ -283,41 +283,16 @@ python advanced_roi_calculator.py
 - [ ] Reinforcement learning for dynamic pricing
 - [ ] Multi-site deployment across regions
 
----
-
 ## Author
 
-**Diaa Essam**  
-Data Scientist | ML Engineer
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com/in/yourprofile)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black)](https://github.com/yourusername)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-green)](https://yourportfolio.com)
-
----
+Omar Essam El Sherbiny: [website](https://omaressam.web.app) · [LinkedIn](https://www.linkedin.com/in/omar-essam-el-sherbiny-b602279b/) · [GitHub](https://github.com/engomaressam)
 
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
 
 ## Acknowledgments
 
 - **PowerNova** - For providing the energy consumption dataset
 - **Course Instructors** - For guidance throughout the capstone project
 - **Open Source Community** - For amazing ML libraries (scikit-learn, XGBoost, SHAP)
-
----
-
-## Contact
-
-For questions, collaboration opportunities, or project inquiries:
-
-- Email: your.email@example.com
-- LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
-- Portfolio: [yourportfolio.com](https://yourportfolio.com)
-
----
-
-**If you find this project useful, please consider giving it a star!**
